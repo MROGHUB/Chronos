@@ -3,6 +3,18 @@
 Self-hosted timekeeping and display orchestration: master broadcast timer, stopwatch, multi-timers, world clocks,
 paired displays with per-screen profiles, multiple workspaces, and mirroring to the dedicated Kairos client.
 
+## Screenshots
+
+![Dashboard with the master timer broadcasting to five displays](docs/screenshots/dashboard.png)
+
+| | |
+|---|---|
+| **Devices and Casts**<br>![Devices and Casts](docs/screenshots/devices.png) | **Paired display showing the broadcast timer**<br>![Paired display showing the broadcast timer](docs/screenshots/display.png) |
+| **Display pairing code and QR**<br>![Display pairing code and QR](docs/screenshots/pairing.png) | **Clock**<br>![Clock](docs/screenshots/clock.png) |
+| **Multi-Timers**<br>![Multi-Timers](docs/screenshots/timers.png) | **World clocks**<br>![World clocks](docs/screenshots/world-clocks.png) |
+| **Schedules**<br>![Schedules](docs/screenshots/schedules.png) | **Customize**<br>![Customize](docs/screenshots/customize.png) |
+| **AppData and Backups**<br>![AppData and Backups](docs/screenshots/backups.png) | **Admin console**<br>![Admin console](docs/screenshots/admin.png) |
+
 ## Quick start
 
 | Step | Command or action |
