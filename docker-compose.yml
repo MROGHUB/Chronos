@@ -1,0 +1,27 @@
+services:
+  chronos:
+    build: .
+    image: ${CHRONOS_IMAGE:-chronos:local}
+    container_name: chronos
+    restart: unless-stopped
+    ports:
+      - "${HOST_PORT:-8080}:8080"
+    environment:
+      PUID: ${PUID:-1000}
+      PGID: ${PGID:-1000}
+      TZ: ${TZ:-UTC}
+      APPDATA_DIR: /appdata
+      PUBLIC_URL: ${PUBLIC_URL:-}
+      TRUST_PROXY: ${TRUST_PROXY:-false}
+      COOKIE_SECURE: ${COOKIE_SECURE:-auto}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      CORS_ORIGINS: ${CORS_ORIGINS:-}
+      METRICS_TOKEN: ${METRICS_TOKEN:-}
+      CAST_DISCOVERY: ${CAST_DISCOVERY:-false}
+    volumes:
+      - ./appdata:/appdata
+    stop_grace_period: 20s
+    security_opt:
+      - no-new-privileges:true
+    # For Chromecast mDNS discovery (Linux hosts only), remove "ports" and use:
+    # network_mode: host
