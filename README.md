@@ -35,7 +35,7 @@ paired displays with per-screen profiles, multiple workspaces, and mirroring to 
 | 3 | Settings → Actions → General → Workflow permissions → **Read and write** |
 | 4 | Push to `main`, or `git tag v1.2.0 && git push origin v1.2.0` |
 | 5 | The `publish` workflow tests, builds `amd64` and `arm64`, and pushes to `ghcr.io/<owner>/chronos` |
-| 6 | To pull without signing in, set the package visibility to Public |
+| 6 | To pull without signing in, set the visibility to Public |
 
 Run a published image: set `CHRONOS_IMAGE=ghcr.io/<owner>/chronos:1.2.0` in `.env`, then `docker compose pull && docker compose up -d --no-build`.
 
